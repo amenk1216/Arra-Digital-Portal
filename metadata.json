@@ -1,0 +1,6 @@
+{
+  "name": "ARRA Digital - Video & Portal Hub",
+  "description": "Aplikasi Web App Hub Video Tutorial, Tools, dan Bonus dengan Google Apps Script Generator",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
